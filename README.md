@@ -6,8 +6,8 @@ Official PyTorch implementation of **DUDA: Discovering Unseen Degradations to Ad
 [[Pretrained models](https://huggingface.co/ses7720/DUDA)]
 [[Datasets](https://huggingface.co/datasets/ses7720/DUDA-WRES)]
 [[Docker image](https://huggingface.co/ses7720/DUDA/tree/main/docker)]
-[Paper (coming soon)]
-[Live demo (coming soon)]
+[[Paper](https://openreview.net/challenge?redirect=%2Fpdf%2Fdbab300ca1e51655571a6dae7d3c71c35dfdcbff.pdf)]
+[[BoseongKim](https://www.linkedin.com/in/boseong-kim-939453373/)]
 
 **TL;DR:** We introduce semi-supervised continual image restoration, where unseen degradations arrive in unlabeled, unpaired streams, and propose DUDA, which discovers them and uses them to guide restoration and pseudo-target selection.
 
@@ -77,8 +77,7 @@ scripts/                            # launcher (run.py), data preparation, asset
 
 ## TODO
 
-- [ ] Add the paper link and citation information.
-- [ ] Add the live demo.
+- [ ] Add citation information.
 
 ## Contents
 

@@ -37,10 +37,10 @@
     <p class="hero-description">A continual restoration framework that discovers emerging degradations<br class="desktop"> and learns from real images without paired clean targets.</p>
     <div class="resources" aria-label="Project resources">
       <a class="button primary" href="https://github.com/bo-oseng/DUDA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg>Code <span aria-hidden="true">↗</span></a>
-      <span class="button unavailable">Paper <small>Coming soon</small></span>
+      <a class="button" href="https://openreview.net/challenge?redirect=%2Fpdf%2Fdbab300ca1e51655571a6dae7d3c71c35dfdcbff.pdf">Paper <span aria-hidden="true">↗</span></a>
       <a class="button" href="https://huggingface.co/ses7720/DUDA">Models <span aria-hidden="true">↗</span></a>
       <a class="button" href="https://huggingface.co/datasets/ses7720/DUDA-WRES">Dataset <span aria-hidden="true">↗</span></a>
-      <span class="button unavailable">Demo <small>Coming soon</small></span>
+      <a class="button" href="https://www.linkedin.com/in/boseong-kim-939453373/">BoseongKim <span aria-hidden="true">↗</span></a>
     </div>
     <div class="hero-footer"><span>UNKNOWN DEGRADATIONS</span><i></i><span>UNPAIRED STREAMS</span><i></i><span>CONTINUAL ADAPTATION</span></div>
   </div>
@@ -110,7 +110,19 @@
     <div class="bias-card"><div><span class="panel-label">COMPOSITION BIAS · TABLE 4</span><h3>A more reliable path<br>toward the clear image.</h3><p>The discovery-adaptive score reduces color error under balanced, low-light-biased, and haze-biased training distributions.</p><span class="bias-label">CIEDE2000 ↓ · lower is better</span></div><div class="bias-values"><div><span>Balanced</span><p>10.81 <i>→</i> <strong>9.87</strong></p></div><div><span>Low-light biased</span><p>11.75 <i>→</i> <strong>10.71</strong></p></div><div><span>Haze biased</span><p>9.53 <i>→</i> <strong>8.73</strong></p></div><small>Without discovery-adaptive score → With score</small></div></div>
   </div>
 </section>
-<section id="resources" class="section resources-section"><div class="shell resource-grid"><div><p class="eyebrow"><span>05</span> EXPLORE DUDA</p><h2>From discovery<br>to your next experiment.</h2><p>The official implementation includes feature learning, category discovery, restoration training, and evaluation.</p><a class="button primary" href="https://github.com/bo-oseng/DUDA">Explore the code <span aria-hidden="true">↗</span></a></div><div class="resource-list"><a href="https://github.com/bo-oseng/DUDA#installation"><span><strong>Get started</strong><small>Environment and dependencies</small></span><b>↗</b></a><a href="https://github.com/bo-oseng/DUDA#training"><span><strong>Reproduce the pipeline</strong><small>Discovery, initialization, and adaptation</small></span><b>↗</b></a><div><span><strong>Paper & citation</strong><small>Publication links and citation details coming soon</small></span><span class="pending">Soon</span></div><a href="https://huggingface.co/ses7720/DUDA"><span><strong>Pretrained models</strong><small>Checkpoints, discovery parameters, and Docker image</small></span><b>↗</b></a><a href="https://huggingface.co/datasets/ses7720/DUDA-WRES"><span><strong>Dataset</strong><small>Training and evaluation data</small></span><b>↗</b></a><div><span><strong>Live demo</strong><small>Coming soon</small></span><span class="pending">Soon</span></div></div></div></section>
+<section id="resources" class="section resources-section">
+  <div class="shell resource-grid">
+    <div><p class="eyebrow"><span>05</span> EXPLORE DUDA</p><h2>From discovery<br>to your next experiment.</h2><p>The official implementation includes feature learning, category discovery, restoration training, and evaluation.</p><a class="button primary" href="https://github.com/bo-oseng/DUDA">Explore the code <span aria-hidden="true">↗</span></a></div>
+    <div class="resource-list">
+      <a href="https://github.com/bo-oseng/DUDA#installation"><span><strong>Get started</strong><small>Environment and dependencies</small></span><b>↗</b></a>
+      <a href="https://github.com/bo-oseng/DUDA#training"><span><strong>Reproduce the pipeline</strong><small>Discovery, initialization, and adaptation</small></span><b>↗</b></a>
+      <a href="https://openreview.net/challenge?redirect=%2Fpdf%2Fdbab300ca1e51655571a6dae7d3c71c35dfdcbff.pdf"><span><strong>Paper</strong><small>Read on OpenReview</small></span><b aria-hidden="true">↗</b></a>
+      <a href="https://huggingface.co/ses7720/DUDA"><span><strong>Pretrained models</strong><small>Checkpoints, discovery parameters, and Docker image</small></span><b>↗</b></a>
+      <a href="https://huggingface.co/datasets/ses7720/DUDA-WRES"><span><strong>Dataset</strong><small>Training and evaluation data</small></span><b>↗</b></a>
+      <a href="https://www.linkedin.com/in/boseong-kim-939453373/"><strong>BoseongKim</strong><b aria-hidden="true">↗</b></a>
+    </div>
+  </div>
+</section>
 </main>
 <footer><div class="shell"><a class="brand" href="#top">✣ DUDA</a><p>DUDA: Discovering Unseen Degradations to Adapt Open-World Image Restoration</p><span>NeurIPS 2026</span></div><p class="credit">Page design adapted from <a href="https://bo-oseng.github.io/CURE/">CURE</a>.</p></footer>
 <dialog id="figure-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title">Figure</h2><button id="close-dialog" aria-label="Close enlarged figure">Close ×</button></div><div class="dialog-scroll"><img id="dialog-image" alt=""></div><p>Scroll to inspect the full figure. Press Esc to close.</p></dialog>
